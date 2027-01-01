@@ -1,18 +1,22 @@
 """Run from the repository root. All arms use the same data, effective batch and schedule."""
 
-import argparse, json, sys, subprocess, time, os
+import argparse
+import os
+import subprocess
+import sys
+import time
 from pathlib import Path
+
 from workflow import ROOT, check, check_matrices, load, sha
 
 
-def run(arm, model, out):
+def training_args(arm, model, out):
     init = ROOT / "versions/v0.3.0/adapter_model.safetensors"
-    if arm == "B":
-        check("v0.3.0", init)
+
     assert load(ROOT / "ablation/audit.json")["sha256"] == sha(
         ROOT / "ablation/train.jsonl"
     )
-    out.mkdir(parents=True, exist_ok=False)
+
     args = [
         sys.executable,
         "-u",
@@ -47,6 +51,14 @@ def run(arm, model, out):
     ]
     if arm == "B":
         args += ["--initial-adapter", str(init)]
+    return args
+
+
+def run(arm, model, out):
+    if arm == "B":
+        check("v0.3.0", ROOT / "versions/v0.3.0/adapter_model.safetensors")
+    args = training_args(arm, model, out)
+    out.mkdir(parents=True, exist_ok=False)
     print(time.ctime(), arm, "start", flush=True)
     with (out / "train.log").open("wb") as f:
         subprocess.run(args, cwd=ROOT, stdout=f, stderr=subprocess.STDOUT, check=True)

@@ -2,8 +2,9 @@
 
 import argparse
 import os
+
+from inference import _eos_ids, load_base_model
 from workflow import ROOT, VERSIONS, check
-from inference import load_base_model, _eos_ids
 
 os.environ.update(HF_HUB_OFFLINE="1", USE_HUB_KERNELS="NO")
 
@@ -14,18 +15,23 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--system", required=True)
     ap.add_argument("--text", required=True)
+    ap.add_argument("--plain", action="store_true")
     args = ap.parse_args()
     folder = ROOT / "versions" / args.version
     check(args.version, folder / "adapter_model.safetensors")
-    from peft import PeftModel
     import torch
+    from peft import PeftModel
 
     base, tok, _ = load_base_model(args.model)
     model = PeftModel.from_pretrained(base, str(folder), is_trainable=False).eval()
     messages = [
-        dict(role="system", content=args.system),
-        dict(role="user", content=args.text),
+        {"role": "system", "content": args.system},
+        {"role": "user", "content": args.text},
     ]
+    if args.version.startswith("v0.4.0-") and not args.plain:
+        from ablation.build import hinted
+
+        messages = hinted({"prompt": messages})["prompt"]
     text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     enc = tok(text, return_tensors="pt", add_special_tokens=False).to("cuda")
     with torch.inference_mode():

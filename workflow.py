@@ -3,9 +3,9 @@
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import subprocess
 import sys
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 VERSIONS = sorted(p.name for p in (ROOT / "versions").glob("v*") if p.is_dir())
@@ -86,6 +86,11 @@ def check(version, weights=None):
 def commands(version, model, out):
     spec = check(version)
     recipe = spec["recipe"]
+    if "arm" in recipe:
+        from experiment import training_args
+
+        yield training_args(recipe["arm"], model, out)
+        return
     for epoch in recipe["epochs"]:
         args = [
             sys.executable,
@@ -133,6 +138,8 @@ if __name__ == "__main__":
         out = (args.out or ROOT / "runs" / args.version).resolve()
         if args.action == "train" and (out.exists() or not args.model.is_dir()):
             ap.error("choose a new output directory and an existing model")
+        if args.action == "train" and args.version == "v0.4.0-B":
+            check("v0.3.0", ROOT / "versions/v0.3.0/adapter_model.safetensors")
         for cmd in commands(args.version, args.model.resolve(), out):
             print(subprocess.list2cmdline(cmd), flush=True)
             if args.action == "train":
