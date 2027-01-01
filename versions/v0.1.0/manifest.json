@@ -1,0 +1,22 @@
+{
+  "version": "v0.1.0",
+  "train": "versions/v0.1.0/train.jsonl",
+  "samples": 160,
+  "recipe": {
+    "epochs": [
+      1,
+      2,
+      3
+    ],
+    "interval": 5,
+    "lr": 0.0002,
+    "chosen_step": 55
+  },
+  "files": {
+    "data/validation.jsonl": "bcd30a1b03003eff24652cb74c128ba39c2cc99b84bfe288932ff0a5d746b949",
+    "versions/v0.1.0/adapter_config.json": "913500bc95e13f223d4eae8584368342d3c476c98a942fa10448beb78990d118",
+    "versions/v0.1.0/train.jsonl": "e89d41f5fc489f069677fe2d78e04a048682040f87e708cf58c8cdfc8410a0d3"
+  },
+  "adapter_sha256": "d588959ba77cc2b688134bf557292d4e1479679b209fe5bd5750c9231a7999c0",
+  "matrices": 504
+}

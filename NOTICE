@@ -1,0 +1,7 @@
+Roleplay-4B
+Training and evaluation code, original Chinese conversation data and separate LoRA deltas.
+Base model: Qwen/Qwen3-4B-Instruct-2507, Qwen Team, Apache License 2.0.
+https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+Modifications: rank-8 adapter training for fictional role dialogue. No base tensors included.
+Literary scenarios use original dialogue. Source pointers in versions/v0.2.0/sources.jsonl
+apply only to releases that include the corresponding scenarios.
