@@ -392,6 +392,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--save-steps", type=int, default=50, help="Save checkpoint every N optimizer steps (default 50)")
     p.add_argument("--eval-steps", type=int, default=50, help="Eval every N optimizer steps (default 50; 0 disables eval)")
     p.add_argument("--save-total-limit", type=int, default=3, help="Max checkpoints to keep (default 3; <=0 keeps all)")
+    p.add_argument("--initial-adapter", help="Warm-start from rank-8 LoRA tensors only, with fresh optimizer")
+    p.add_argument("--record-selection", action="store_true", help="Include final validation and save best step")
     p.add_argument("--resume-from-checkpoint", default=None,
                    help="Checkpoint dir to resume from, or 'true' to resume the latest checkpoint in --output-dir")
     return p.parse_args()
@@ -489,6 +491,25 @@ def main() -> int:
         target_modules="all-linear",
     )
     model = get_peft_model(model, lora_config)
+    if args.initial_adapter:
+        if args.resume_from_checkpoint:
+            raise ValueError("Cannot combine adapter initialization and resume")
+        from safetensors.torch import load_file
+        from peft import set_peft_model_state_dict, get_peft_model_state_dict
+        from workflow import check_matrices, sha
+
+        initial = Path(args.initial_adapter)
+        check_matrices(initial)
+        original = load_file(str(initial), device="cpu")
+        set_peft_model_state_dict(model, original)
+        loaded = get_peft_model_state_dict(model)
+        if set(original) != set(loaded) or any(
+            not torch.equal(loaded[k].detach().cpu().float(), t.float())
+            for k, t in original.items()
+        ):
+            raise ValueError("LoRA initialization mismatch")
+        print(f"[INIT] verified {len(loaded)} tensors from {sha(initial)}", flush=True)
+        del original, loaded
     trainable, total = model.get_nb_trainable_parameters()
     print(
         f"[MODEL] LoRA r={args.lora_r} alpha={args.lora_alpha} dropout={args.lora_dropout} "
@@ -581,6 +602,16 @@ def main() -> int:
 
     t0 = time.time()
     trainer.train(resume_from_checkpoint=resume_arg)
+    if args.record_selection:
+        if not eval_enabled:
+            raise ValueError("Selection needs validation")
+        if trainer.state.global_step % args.eval_steps:
+            trainer.evaluate()
+        losses = {int(x["step"]): float(x["eval_loss"]) for x in trainer.state.log_history
+                  if "eval_loss" in x}
+        best = min(losses, key=lambda k: (losses[k], k))
+        with (output_dir / "selection.json").open("w", encoding="utf8") as f:
+            json.dump(dict(losses=losses, best=best), f, indent=2)
     elapsed = time.time() - t0
 
     # ---- Final adapter ----
