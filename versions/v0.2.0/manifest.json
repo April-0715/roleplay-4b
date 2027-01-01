@@ -1,0 +1,26 @@
+{
+  "version": "v0.2.0",
+  "train": "versions/v0.2.0/train.jsonl",
+  "samples": 500,
+  "recipe": {
+    "epochs": [
+      1
+    ],
+    "interval": 21,
+    "lr": 0.0002,
+    "chosen_step": 63
+  },
+  "files": {
+    "data/validation.jsonl": "bcd30a1b03003eff24652cb74c128ba39c2cc99b84bfe288932ff0a5d746b949",
+    "versions/v0.2.0/adapter_config.json": "dba69c86a43e97acd8f7157f59aa875bfb2a67c704d03e2aca66034d6b8d6fb9",
+    "versions/v0.2.0/corpus.jsonl": "d373802b0c64798940c76d676b67cd0814a1b023f64efc940433f319068e2b2a",
+    "versions/v0.2.0/daily.txt": "ba8fb1f3bfdba2cde56999c8bd8ebead396c867041ff16c30960d15b284dabe4",
+    "versions/v0.2.0/extensions.txt": "b0fff8c65b55cf5458b79502cec94270899b6e0ae0fb75d4c2bc8b6bd5867ea7",
+    "versions/v0.2.0/index.jsonl": "b9a05ea83b89a1d12211750431c2f332a5cf6d5ea6affd99803b102e6c4fc69a",
+    "versions/v0.2.0/memory.txt": "9e6b29f2fefddd57eaf4c306539128306b270ca612b0f2ee970eb2baea5b98b9",
+    "versions/v0.2.0/sources.jsonl": "26841ab8d9e2ba609059bcb14033becda3cb235df19eee4dc5cad53d739e37da",
+    "versions/v0.2.0/train.jsonl": "77feac7a881e1b6cab8dcb7049d1efbe56e5a4ef69aad4e9841de75f8bfa4f7b"
+  },
+  "adapter_sha256": "73ccaa2b5dddb64bb0facc69dc121cc43689857d27583848b500f9236a610b01",
+  "matrices": 504
+}
