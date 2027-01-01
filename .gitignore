@@ -17,3 +17,4 @@ checkpoint-*/
 .cache/
 .rustup/
 .ruff_cache/
+run-results.json

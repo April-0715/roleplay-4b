@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "quantization": {
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16"
+    },
+    "torch_dtype": "bfloat16",
+    "cuda_available": true,
+    "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "torch_version": "2.12.0.dev20260408+cu128"
+  },
+  "results": {
+    "first": {
+      "validation": {
+        "tokens": 806,
+        "nll": 2.87335,
+        "accuracy": 0.39702
+      },
+      "referenceFresh": {
+        "tokens": 633,
+        "nll": 3.03564,
+        "accuracy": 0.3981
+      },
+      "referenceRegression": {
+        "tokens": 474,
+        "nll": 3.21471,
+        "accuracy": 0.37342
+      },
+      "sha256": "d588959ba77cc2b688134bf557292d4e1479679b209fe5bd5750c9231a7999c0",
+      "elapsed": 65.8,
+      "fresh": {
+        "mean": 29.64,
+        "median": 29.0,
+        "short10": 0,
+        "stops": 36,
+        "loops": 0,
+        "empty": 0,
+        "identical_pairs": []
+      },
+      "regression": {
+        "mean": 28.89,
+        "median": 27.0,
+        "short10": 2,
+        "stops": 36,
+        "loops": 0,
+        "empty": 0,
+        "identical_pairs": []
+      }
+    },
+    "second": {
+      "validation": {
+        "tokens": 806,
+        "nll": 3.05554,
+        "accuracy": 0.36973
+      },
+      "referenceFresh": {
+        "tokens": 633,
+        "nll": 2.78451,
+        "accuracy": 0.43286
+      },
+      "referenceRegression": {
+        "tokens": 474,
+        "nll": 2.63465,
+        "accuracy": 0.46624
+      },
+      "sha256": "73ccaa2b5dddb64bb0facc69dc121cc43689857d27583848b500f9236a610b01",
+      "elapsed": 38.6,
+      "fresh": {
+        "mean": 13.22,
+        "median": 13.0,
+        "short10": 8,
+        "stops": 36,
+        "loops": 0,
+        "empty": 0,
+        "identical_pairs": [
+          9
+        ]
+      },
+      "regression": {
+        "mean": 12.56,
+        "median": 12.0,
+        "short10": 9,
+        "stops": 36,
+        "loops": 0,
+        "empty": 0,
+        "identical_pairs": [
+          7,
+          9
+        ]
+      }
+    },
+    "third": {
+      "validation": {
+        "tokens": 806,
+        "nll": 3.00401,
+        "accuracy": 0.36725
+      },
+      "referenceFresh": {
+        "tokens": 633,
+        "nll": 2.62811,
+        "accuracy": 0.45024
+      },
+      "referenceRegression": {
+        "tokens": 474,
+        "nll": 2.60127,
+        "accuracy": 0.46203
+      },
+      "sha256": "427e3a5628e6ad708fe21640cc171eb7c1a0f81e63d56cb10b93e749cd8ab2c0",
+      "elapsed": 45.4,
+      "fresh": {
+        "mean": 18.47,
+        "median": 17.5,
+        "short10": 3,
+        "stops": 36,
+        "loops": 0,
+        "empty": 0,
+        "identical_pairs": []
+      },
+      "regression": {
+        "mean": 18.5,
+        "median": 17.5,
+        "short10": 1,
+        "stops": 36,
+        "loops": 0,
+        "empty": 0,
+        "identical_pairs": []
+      }
+    }
+  }
+}

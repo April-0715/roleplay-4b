@@ -1,11 +1,16 @@
-# Roleplay-4B · v0.2.0
+# Roleplay-4B · v0.3.0
 
-第二版增加多轮历史、文学情境重构和记忆边界样本。回复明显缩短，需检查是否遗漏应有的关心和立场。
+中文角色扮演与陪伴对话实验。公开训练语料、构建代码、训练脚本、评测与诊断。仅分发 LoRA 低秩增量。
 
 |版本|样本|发布步数|主要调整|
 |---|---:|---:|---|
 |[v0.1.0](versions/v0.1.0)|160|55|原创角色卡|
 |[v0.2.0](versions/v0.2.0)|500|63|多轮日常与文学情境|
+|[v0.3.0](versions/v0.3.0)|500|63|关系、经历与人格对照|
+
+**先看结果**　[诊断与局限](diagnosis.md) · [三版同题对比](reports/三版对比.md) · [评测复现](evaluation.md)
+
+第三版在 36 道新题的匿名 AI 评阅中得 38/72，前两版为 33 和 34。第三版对经历更敏感，但情感陪伴仍不及初版。27 组候选对照显示训练步数增加没有带来持续收益。未作独立人工复评或跨参数规模测试。
 
 ## 本地运行
 
@@ -13,21 +18,21 @@
 
 ```sh
 python -m pip install -r requirements.txt
-python workflow.py verify v0.2.0
-python workflow.py plan v0.2.0 --model YOUR_LOCAL_MODEL
-python workflow.py train v0.2.0 --model YOUR_LOCAL_MODEL
+python workflow.py verify v0.3.0
+python workflow.py plan v0.3.0 --model YOUR_LOCAL_MODEL
+python workflow.py train v0.3.0 --model YOUR_LOCAL_MODEL
 ```
 
-plan 仅打印命令。train 从本地底模训练，默认输出到 runs/v0.2.0，拒绝覆盖现有目录。普通单轮版本使用输出目录顶层权重。初版使用第三段训练的 checkpoint-55，见下文。训练过程中的优化器、分词器和中间检查点仅留在本地。版本目录包含训练集、清单以及 PEFT 配置。
+plan 仅打印命令。train 从本地底模训练，默认输出到 runs/v0.3.0，拒绝覆盖现有目录。普通单轮版本使用输出目录顶层权重。初版使用第三段训练的 checkpoint-55，见下文。训练过程中的优化器、分词器和中间检查点仅留在本地。版本目录包含训练集、清单以及 PEFT 配置。
 
 ## 加载发布权重
 
 只需在训练和下载成品两种路径中选择一种。每个 Release 仅附一个 adapter_model.safetensors，包含 252 对秩为 8 的 LoRA A/B 矩阵。配置已在对应版本目录，底模与分词器需单独提供。以下使用 GitHub CLI，也可直接从 [Releases](https://github.com/April-0715/roleplay-4b/releases) 手动下载到同名目录。
 
 ```sh
-gh release download v0.2.0 --repo April-0715/roleplay-4b --pattern adapter_model.safetensors --dir versions/v0.2.0
-python workflow.py verify v0.2.0 --weights versions/v0.2.0/adapter_model.safetensors
-python chat.py v0.2.0 --model YOUR_LOCAL_MODEL --system "【角色卡】小风，话少，爱打趣。【与用户的关系】发小。" --text "周末想做点什么？"
+gh release download v0.3.0 --repo April-0715/roleplay-4b --pattern adapter_model.safetensors --dir versions/v0.3.0
+python workflow.py verify v0.3.0 --weights versions/v0.3.0/adapter_model.safetensors
+python chat.py v0.3.0 --model YOUR_LOCAL_MODEL --system "【角色卡】小风，话少，爱打趣。【与用户的关系】发小。" --text "周末想做点什么？"
 ```
 
 verify 校验版本数据和配置摘要。指定 --weights 时还检查矩阵键名、秩、存储范围及 SHA256。chat.py 运行单轮贪心生成。多轮历史和长期记忆需由调用方提供。角色可能虚构经历或向不合适的对象透露角色背景，请勿将其当作隐私隔离机制。
@@ -44,3 +49,9 @@ verify 校验版本数据和配置摘要。指定 --weights 时还检查矩阵�
 ## 语料构建
 
 v0.2.0 用 30 个文学情境重构 60 条原创起始样本与 90 条后续分支，其余为 250 条日常和 100 条专项。作品仅提供情境，未附原书正文。[来源与章节](versions/v0.2.0/sources.jsonl)按组编号关联。运行 `python versions/v0.2.0/build.py` 从整理好的文本重建数据与逐行索引。
+
+v0.3.0 沿用 290 条，替换 210 条，保持三类规模。新增 105 段两轮对话，其中 112 条改变经历、78 条改变关系、20 条改变人格。运行 `python versions/v0.3.0/build.py`，从上版与新增情境重新生成数据。构建会写入对应版本目录，完成后用 verify 核对。训练和评测细节见 [复现说明](evaluation.md)。
+
+## 离线检查
+
+运行 `python -m unittest -v test_archive` 验证版本清单、诊断计数和末轮问题留出。标准库即可运行。放入发布附件后，会额外校验矩阵结构与摘要。
