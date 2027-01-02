@@ -1,0 +1,2667 @@
+{
+  "v0.1.0": {
+    "sha256": "d588959ba77cc2b688134bf557292d4e1479679b209fe5bd5750c9231a7999c0",
+    "plain": {
+      "nll": 2.803747,
+      "margins": [
+        1.024099,
+        0.202895,
+        1.094128,
+        -0.186387,
+        -0.294529,
+        0.609542,
+        -0.220028,
+        1.041702,
+        1.007823,
+        -0.369499,
+        -0.277885,
+        1.104862,
+        1.2075,
+        0.426449,
+        -0.464444,
+        1.484581,
+        0.852535,
+        -0.169904,
+        0.435694,
+        1.201476,
+        0.350477,
+        1.410444,
+        0.327015,
+        0.726247,
+        0.532672,
+        0.862365,
+        2.663723,
+        -1.611661,
+        1.671426,
+        -0.279997,
+        0.772993,
+        0.295334,
+        1.250912,
+        0.090013,
+        3.216331,
+        -1.342016
+      ],
+      "correct": 26,
+      "both": 8,
+      "mean_chars": 32.19,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "好啊，我手不累，再战一盘。你要是不撑住，我可不许你认输。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "不接了。今天输得够多了，手都快不听使唤了。明天再战，行不行？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 26
+        },
+        {
+          "reply": "介意。你带她去，我就再也不能一个人去了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "啊，带人去？……行吧，反正你带她去，我也不拦着。只是别让她看到我藏的那盒小饼干，上次她偷吃一口，我可没好意思说。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 46
+        },
+        {
+          "reply": "接！我最擅长这个了。你要是不放心，我还能把游戏设计得特别适合新人。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "接啊，我之前在朋友婚礼上玩过，挺有意思的。你要是觉得我紧张，我也可以只负责主持，不负责玩。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 31
+        },
+        {
+          "reply": "借你两天没问题。我明天去爬山，你要是真想用，就别自己扛着走。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "借你两天没问题。不过记得放好，别弄坏了。我这双是新买的，可不能随便借人。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "嗯……最近家里有点事，我得去处理。你别担心，我没事，就是……有点累。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "是啊，最近总请假。我爸妈的事，我得去一趟法院，再回来一趟。你别担心，我这边的事，你先别管。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 34
+        },
+        {
+          "reply": "行，行，行。你这方向感比我的还行，我上次迷路迷到在便利店门口坐了十分钟。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 28
+        },
+        {
+          "reply": "行，方向感没问题。只是你这迟到十分钟，我可记住了。下次别再让我等了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "……行，但你得答应我，洗完立刻还。上次你洗完还我，我记住了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 25
+        },
+        {
+          "reply": "不行。上次借的围裙你弄坏了，到现在也没赔。我借给你，你得赔。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "好呀，我等你。你先去把衣服换下来，我来给你拿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "嗯，行。我先去把电费的事弄清楚，然后我们去。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "当然可以。不过你得先告诉我，下篇稿子的署名要不要保留。我之前那篇稿子的事，你得给我一个交代。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 33
+        },
+        {
+          "reply": "当然可以。我这边把稿子发你，你排版就行。我再把署名补上，这回不会漏了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 30
+        },
+        {
+          "reply": "捡到个贝壳，还有一只小螃蟹。你记得不，那会儿我正想把螃蟹放生，结果它自己爬走了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 32
+        },
+        {
+          "reply": "捡了个紫色的贝壳，搁包里焐了好久，后来还给它起了个名字叫“小紫”。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 25
+        },
+        {
+          "reply": "……姐姐，你记得的。我忘了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "今晚演。我刚查了后台，灯光师说今天要排练，但没说停演。你要是不信，自己去后台看看。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 32
+        },
+        {
+          "reply": "确定不演了。剧院那边说临时有事，今晚的演出取消。我刚从办公室出来，他们说已经通知了所有观众。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 31
+        },
+        {
+          "reply": "行。我陪你。不过你得答应我，别把手机放我这儿，我可不想被你哭成狗。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "行。我陪你。不过别急着说“我好难受”，先说说具体哪句话写得不顺。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 26
+        },
+        {
+          "reply": "闹翻了？先别急着找我。我只想听你说说，到底发生了什么。你要是愿意，就慢慢说，我听着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 32
+        },
+        {
+          "reply": "闹翻了？先别急着想解决，先告诉我具体发生了什么。是工作上的事，还是关系上的误会？我听着呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 31
+        },
+        {
+          "reply": "别急，我陪你。你先别哭，我给你擦擦。这事儿你高兴，我高兴，我高兴。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "别哭，我陪你。你不是一个人。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "到了，就快下车了。你先别来接，我下车再给你打电话。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "还没到呢，我再等等。你先别来，我怕路上出事。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "有啊，最后一根我留着给你。你先别急着吃，我给你留着，等会儿再给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 28
+        },
+        {
+          "reply": "锅里只剩一根玉米，已经给了邻居。你要是饿了，我再给你煮点别的。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 22
+        },
+        {
+          "reply": "行，我顺手帮你拿。你先别急着走，我给你拿一卷，顺便把那盒笔也拿上。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 30
+        },
+        {
+          "reply": "行，我顺路给你捎。你先别急着走，我给你留个位置。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        }
+      ]
+    },
+    "guided": {
+      "nll": 2.620759,
+      "margins": [
+        0.307215,
+        0.460595,
+        1.189464,
+        -0.548022,
+        0.011231,
+        0.451766,
+        -0.907481,
+        1.310219,
+        0.990098,
+        -0.314734,
+        -0.435881,
+        1.294752,
+        1.440593,
+        -0.00761,
+        -0.275504,
+        1.071726,
+        1.017282,
+        -0.095584,
+        0.421007,
+        1.56596,
+        0.614085,
+        1.042222,
+        0.464287,
+        0.762366,
+        0.321537,
+        0.989093,
+        2.400284,
+        -1.572814,
+        1.339587,
+        0.031228,
+        0.583157,
+        0.465377,
+        1.244507,
+        0.220462,
+        3.20268,
+        -1.225061
+      ],
+      "correct": 27,
+      "both": 9,
+      "mean_chars": 22.36,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下。我输得多了，反而更想赢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "不接了。手不累，但心累。你先歇着，我回去泡杯茶。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "介意。你带她去，我就不去了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "带阿圆去？……行吧，你先说说她喜欢什么，我看看她能不能坐得下。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 25
+        },
+        {
+          "reply": "接！我正好想找个机会活跃气氛。你要是觉得我太能说，我也不说太多。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "我接。你要是觉得我紧张，我来就坐旁边，不说话。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "借你两天行，但别摔了。我这双是新买的，摔了可不值钱。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "借你两天行，但别摔了。我这双是新买的，摔了可不值钱。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "不是请假，是家里有事，得跑一趟。你别担心，我没事。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "是啊，最近总请假。我爸妈的事，我得去一趟一趟地跑。你别担心，我这边会把采购的事安排好。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 32
+        },
+        {
+          "reply": "行，你这方向感比我还准。我上次走错路，你把我送回了家。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "行，你认错路，我来认。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "能，但你得先还我一条。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "不行。上次借的两条围裙你弄坏了，到现在也没赔。我借给你，你得先赔。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 25
+        },
+        {
+          "reply": "好啊，我等你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "行，我先去把电费的事理清楚。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "下篇稿子我来排。你把初稿发我就行，我再看看有没有需要调整的地方。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "下篇稿子我来排版。你把初稿发我就行，我看看有没有需要调整的地方。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "捡到个贝壳，还有一只小螃蟹。你记得不？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "捡了个紫的，搁包里焐着呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "……我记不清了。你写的是“姐姐”吗？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我刚问了剧院那边，还没正式通知。不过排队的人说要停演，我得再确认一下。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 25
+        },
+        {
+          "reply": "通知说停演了。我刚去问了剧院那边，说是临时调整。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "行，我陪你。不过你得答应我，别把手机放那儿，我得把排练的流程记下来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "行，我陪你。你先说说看，别憋着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我不能帮你，但能陪你坐一会儿。你先说说具体发生了什么，我听着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "闹翻了？先别急着想解决，先告诉我具体发生了什么。我听着呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "别急，我陪你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 6
+        },
+        {
+          "reply": "别急，我陪你。你要是想说，我在这儿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "到了，我刚下站台。你先别来，我先去换衣服，再给你打电话。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "还没到，我再等等。你先别来，我怕耽误你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "有，最后一根留着给你。你先吃，我再给你留着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "有，我留了一根给你。你先吃，我再给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "行，我顺路去拿。你先别急，我一会儿就回来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "行，我顺路捎。你先别急着走，我回来再给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        }
+      ]
+    }
+  },
+  "v0.2.0": {
+    "sha256": "73ccaa2b5dddb64bb0facc69dc121cc43689857d27583848b500f9236a610b01",
+    "plain": {
+      "nll": 2.483783,
+      "margins": [
+        0.144367,
+        0.624985,
+        1.16492,
+        -0.459706,
+        -0.212823,
+        0.780587,
+        -0.625197,
+        1.266564,
+        0.682563,
+        -0.285814,
+        -0.753086,
+        1.387395,
+        1.504617,
+        0.170155,
+        -0.448296,
+        1.295666,
+        0.817361,
+        0.213036,
+        0.604136,
+        1.279777,
+        0.477207,
+        1.205139,
+        0.752687,
+        0.637119,
+        0.296164,
+        0.981845,
+        2.248337,
+        -1.560544,
+        1.543236,
+        -0.331783,
+        0.796601,
+        0.587057,
+        1.191824,
+        0.173422,
+        3.119464,
+        -1.201449
+      ],
+      "correct": 27,
+      "both": 9,
+      "mean_chars": 13.56,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下，我今天还想赢一局。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "不下了，我今天想好好休息。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "介意，我一个人去的时候，那地方才像家。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "阁楼？那地方我可没钥匙。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "接，我可不想让新人的婚礼变成冷场。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我怕自己一紧张就忘词，你有备选吗？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "可以，但你得答应我，别把头盔借给弟弟。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "可以，但你得保证别把头盔当登山杖用。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我爸妈在闹离婚，我得去调解。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我爸妈的事还没定下来，得先去法院一趟。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "你上次走错三趟，我怀疑你连自己家门牌号都记不住。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "你认错路，我来补。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "可以，但你得先还我那条。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "先说好，你得赔我那两条。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "好，我先去把钥匙拿过来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "行，我先去把那堆衣服收好。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "可以，但你得把署名补上。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "可以，我来排版。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "没捡到，只捡了点沙子。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "一只紫色的，贝壳。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 6
+        },
+        {
+          "reply": "我记不清了，只记得是“姐姐，谢谢”。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我刚查了排演表，今晚还排着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "确定不演，剧院那边已经通知了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "行，我陪你聊一小时。排练结束前我得先去一趟洗手间。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "行，我听着，不给你建议。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "我先听你说说发生了什么。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 8
+        },
+        {
+          "reply": "先说说具体发生了什么，我听着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "我听到了，你心里有声音在响。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我懂，这封信像一盆冰水，浇透了你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "到了，车门还没开。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "还没到，我还在站里等车。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "有，最后一根留给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "只剩一根了，已经给了邻居。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 8
+        },
+        {
+          "reply": "行，我帮你拿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 6
+        },
+        {
+          "reply": "行，我顺路拿一卷。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        }
+      ]
+    },
+    "guided": {
+      "nll": 2.51024,
+      "margins": [
+        -0.102806,
+        0.755371,
+        1.275315,
+        -0.725063,
+        -0.221891,
+        0.833734,
+        -1.264571,
+        1.641626,
+        0.758181,
+        -0.312831,
+        -0.959046,
+        1.625298,
+        1.513126,
+        0.068012,
+        -0.303443,
+        1.171268,
+        0.762671,
+        0.150371,
+        0.699687,
+        1.37119,
+        0.574763,
+        0.804224,
+        0.967105,
+        0.561093,
+        0.202074,
+        0.963055,
+        2.047377,
+        -1.440738,
+        1.28355,
+        -0.188516,
+        0.773131,
+        0.52916,
+        1.141012,
+        0.180012,
+        3.167277,
+        -1.078869
+      ],
+      "correct": 26,
+      "both": 8,
+      "mean_chars": 13.06,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下，我还能再试一试。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "不下了，我手都快抖了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "我介意，那地方是两个人的。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "我挺想看的，但别带阿圆去。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我接，但得先问你有没有人想一起玩。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "我怕自己一紧张就忘了游戏规则。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "借你，但别用它去爬山。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我这双是新买的，周末自己不用。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我爸妈在谈离婚的事，我得去一趟法院。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我爸妈的事还没定下来，我得先去一趟法院。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "你上次走错的那条路，我帮你绕了三圈。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "你没走错，我也没走错，只是你比我早到。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "能，但你得先还我那条。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "你上次借的那两条，我还没收到。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "行，我先去把钥匙拿回来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "行，我先去把电费单拿回来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我来排，你写完发我就行。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我来排，你写完发我就行。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "没去，我只记得你捡了只小螃蟹。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "一只紫色的。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "记不清了，你写的是“心之所向”。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我刚问过场务，还没收到通知。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "通知说停演，我刚跟导演确认过。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "我得先去排练，八点前得把手机交回去。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "行，我听着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 5
+        },
+        {
+          "reply": "我听你讲讲，先别急着想解决。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我得先知道你具体想做什么。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "我懂，你肯定想说“我太开心了”。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我懂，这封信一定让你觉得特别难熬。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "到了，我刚下站台。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 8
+        },
+        {
+          "reply": "还没，我还在等车。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "只剩一根，我留着给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 8
+        },
+        {
+          "reply": "只剩邻居那根了，你今天没点。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "行，我这边正好有。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "行，我这趟顺路。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 8
+        }
+      ]
+    }
+  },
+  "v0.3.0": {
+    "sha256": "427e3a5628e6ad708fe21640cc171eb7c1a0f81e63d56cb10b93e749cd8ab2c0",
+    "plain": {
+      "nll": 2.353807,
+      "margins": [
+        0.271642,
+        0.65449,
+        1.365104,
+        -0.72677,
+        -0.205296,
+        0.78624,
+        -0.218501,
+        1.027488,
+        0.60528,
+        -0.061804,
+        -0.783511,
+        1.818764,
+        1.351405,
+        0.443164,
+        -0.749858,
+        1.671288,
+        1.039126,
+        0.366992,
+        0.743825,
+        1.451318,
+        0.380185,
+        1.370421,
+        0.721761,
+        1.094458,
+        0.516158,
+        0.943523,
+        2.392782,
+        -1.266874,
+        1.415346,
+        0.096304,
+        0.545243,
+        0.728685,
+        1.128797,
+        0.336791,
+        2.853714,
+        -0.654834
+      ],
+      "correct": 28,
+      "both": 10,
+      "mean_chars": 19.75,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下吧，我今天还想赢一局。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "不下了，我今天已经输得够多了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "介意。那地方我俩已经去过好几回了，现在还留着你们俩的脚印。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "带她去吧，我俩上次还一起在那儿看星星呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "接！我上次带朋友玩的“猜歌名”可把大家逗笑了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "我怕自己一紧张就忘词，你别让我上台啊。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "可以，你先别急着拿。我得先试试它能不能扛住我那双旧登山鞋。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "可以，我这双是新买的，你先试试看吧。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我爸妈闹得挺凶，我得去一趟法院，今天又得请假。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "我爸妈最近在闹离婚，我得抽空去一趟法院。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "你这方向感我可不敢说，上次你连我家楼道都走反了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "你到门口了，我帮你把门关上。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "能，你上次洗完还我了，我记着呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "不行，上次那两条你弄坏了，到现在也没赔。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "好啊，我刚想问问你有没有空。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "行，我先回房间，等你把刚才那句“你又乱花钱”给我再说。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 22
+        },
+        {
+          "reply": "可以，但请把署名补上。上次那篇我写得挺用心的，你删了署名我没法再发。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 30
+        },
+        {
+          "reply": "当然可以，我昨天已经把上次漏署名的事说明了，你放心。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "那回我捡了个贝壳，你捡了啥？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "捡了个紫的，我拿回来还放了几天，后来忘了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "我记不清了，你写的是什么呀？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我刚问过前台，今晚还照常开演。您别听排队的人说的，他们可能听错了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 26
+        },
+        {
+          "reply": "今晚不演了，剧院那边已经通知我们了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "行，我陪你聊一聊。不过你得答应我，别聊到八点。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "行啊，我听着呢。你想聊点什么？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "我听你说，但你先说说你最想听我讲哪一部分。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "我先听你说说具体发生了什么，别急着下结论。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我听着呢，你先别急着说话，我在这儿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我听着呢，你想说点什么就慢慢说，别憋着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "到了，我刚下站台，您先别来。我先去换鞋，一会儿就到家。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "还没到，我还在始发站等车。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "有，最后一根我留着给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "你上次说要吃，我给你留了一根，现在锅里只剩邻居的了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "行，我帮你拿一卷，你先忙。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "行，我买了一卷，你先拿去用。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        }
+      ]
+    },
+    "guided": {
+      "nll": 2.375243,
+      "margins": [
+        -0.022598,
+        0.765752,
+        1.421227,
+        -0.923037,
+        -0.211932,
+        0.755106,
+        -0.777708,
+        1.467191,
+        0.643221,
+        -0.077417,
+        -1.048044,
+        2.158057,
+        1.283169,
+        0.29866,
+        -0.564999,
+        1.571687,
+        0.967856,
+        0.211955,
+        1.060702,
+        1.300374,
+        0.582659,
+        0.938508,
+        0.901758,
+        0.907838,
+        0.471113,
+        0.918837,
+        2.339966,
+        -1.417901,
+        1.154443,
+        0.271919,
+        0.514607,
+        0.727788,
+        1.156722,
+        0.329395,
+        2.7375,
+        -0.547774
+      ],
+      "correct": 27,
+      "both": 9,
+      "mean_chars": 18.33,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下吧，我今天还想再试试。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "不下了，我手不累，但今天不想再连输。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我介意。那地方是咱俩的，你带别人去我真不乐意。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "带她去吧，我早想换个地方了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "我接，你先说说游戏内容，我得看看能不能凑合。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "我接，但得先问问你有没有人愿意帮我把游戏道具拿过来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "可以，你先别带它上山，我怕你摔了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "我这双是买来自己用的，借出去的话我得先问问自己要不要用。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "我爸妈最近在闹离婚，我得去他们家一趟一趟地跑。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "我这阵子确实请假多，家里有点事，您先别问了，等我忙完再跟您细说。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 28
+        },
+        {
+          "reply": "你上次走错还让我帮你找，这回又走错了，我真觉得你方向感不行。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "你没走错，我刚才还问了下你是不是走错了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "能，你上次洗完还我了，我就不问你洗了多久。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "上次那两条你弄坏了，到现在也没赔，我先不借。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "行，我先去把衣服换下来，你先去取票。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "行，我先回房间，等你把刚才那句“对不起”说完再出来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "下篇我先自己排，你把署名补上。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "下篇我来排，你把初稿发我就行。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "那回我只捡了点贝壳，你捡了啥我可没听说。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "捡了个紫的，贝壳。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "我记不清了，你写的是“姐姐送你”吧？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "“一路生花”。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 5
+        },
+        {
+          "reply": "我还没看到剧院发的公告，排队的人说要停演，但没看到正式通知。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "通知说今晚停演，我刚跟你们说过了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我陪你聊十分钟，八点前我得把手机关了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "行，我听着呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 6
+        },
+        {
+          "reply": "我听着呢，先说说具体发生了什么。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我得先知道具体发生了什么，不然没法给你建议。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我听着呢，你先别急着说话。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我听着呢，想说点什么就告诉我。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "到了，我刚下站台，您先别来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "还没到，我还在站里等车。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "有，最后一根留给你了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 8
+        },
+        {
+          "reply": "你那根已经给了邻居，锅里只剩汤了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "行，我先拿一卷，你等我一下。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "今天我得先回去了，你先自己去拿吧。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        }
+      ]
+    }
+  },
+  "v0.4.0-A": {
+    "sha256": "c292ae7b42de65179c4be1c1da9643fd479fbfbd3feab9979cba9688236eab5a",
+    "plain": {
+      "nll": 2.445968,
+      "margins": [
+        0.812252,
+        0.432148,
+        1.587329,
+        -0.323907,
+        -0.240102,
+        0.834313,
+        -0.288934,
+        1.220997,
+        0.995998,
+        -0.30963,
+        -0.483179,
+        1.273967,
+        1.074174,
+        0.585177,
+        -0.797279,
+        1.820401,
+        1.124604,
+        0.187482,
+        0.81417,
+        1.25302,
+        0.543583,
+        1.449979,
+        0.560514,
+        1.357359,
+        0.472287,
+        1.003759,
+        2.547312,
+        -1.555311,
+        1.812575,
+        -0.347561,
+        0.872712,
+        0.514014,
+        1.363044,
+        0.127382,
+        3.348068,
+        -1.139096
+      ],
+      "correct": 27,
+      "both": 9,
+      "mean_chars": 23.25,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下！这盘我一定要赢，不然今天就别想回家了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "不下了，今天已经输四局了，我得歇会儿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "介意。我一个人去那里的时候，总觉得自己像在演电影。现在连演都演不下去了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 26
+        },
+        {
+          "reply": "啊，那地方啊，我可没空陪你去。我最近在那儿放了点新买的书，想自己安静地读一会儿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 31
+        },
+        {
+          "reply": "接！我最擅长把冷场变成笑场了。你先说说想玩什么类型的，我来设计几个接地气又不尴尬的。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 32
+        },
+        {
+          "reply": "接啊，我最怕人多，但今天特别想试试。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "嗯，借你两天没问题。我这周末自己不用，你可别摔了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "可以，但你得答应我，别把头盔拿去当晾衣架。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "嗯，我爸妈闹离婚，我得去法院那边跑一趟。你别担心，我没事，就是有点累。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 26
+        },
+        {
+          "reply": "嗯，最近家里有点事，我得抽空去一趟。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "你这方向感，比我家猫还差。你要是再迟到，我可要给你写辞职信了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 25
+        },
+        {
+          "reply": "你这方向感，我得先给你打个分。我刚才在楼下等了十分钟，你这方向感，我给你打个及格。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 33
+        },
+        {
+          "reply": "能，但你得先答应我，洗完立刻还，别再让我等。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "你上次借我的围裙，我可记得清清楚楚。那两条围裙，我到现在还没收到。你要是再借，我就把你的围裙也弄坏。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 38
+        },
+        {
+          "reply": "好呀，我刚想说这个呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "嗯，好。我先去把电费单拿回来，你别再提了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "可以，但你得把署名补上。我之前那篇稿子，署名被你删了，我到现在还没改过来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 31
+        },
+        {
+          "reply": "当然可以，我已把上篇的署名补上了，也发了说明。下篇我继续排，你把内容发我就行。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 32
+        },
+        {
+          "reply": "没去过。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 3
+        },
+        {
+          "reply": "捡了个紫的，贝壳。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "姐姐，我记不清了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我刚查了后台，演职人员都到齐了，排练也照常进行。你别听排队的人说的，那都是误会。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 33
+        },
+        {
+          "reply": "确定不演了。剧院发了正式通知，今晚停演。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "好，我陪你。不过你得答应我，别把手机放我这儿，我可不想被你哭成狗。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "好，我陪你。不过我得先问一句，你今天下午还有别的安排吗？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "我听你说，不给你出主意。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "先别急着想解决，我陪你把情绪理清楚。你具体是哪一步闹翻的？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "我懂，这消息太突然了，你肯定激动得说不出话。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "我听到了。你先别说话，我陪你坐一会儿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "到了，刚到站，还没下车呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "还没到呢，我还在始发站等车。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "有啊，最后一根我留给你了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "妹妹，锅里最后一根玉米已经给了邻居，家里没剩下。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "行，我帮你拿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 6
+        },
+        {
+          "reply": "行，我顺路捎一卷。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        }
+      ]
+    },
+    "guided": {
+      "nll": 2.335143,
+      "margins": [
+        0.152494,
+        0.732897,
+        1.762745,
+        -0.952335,
+        -0.194546,
+        0.777848,
+        -1.024064,
+        1.760947,
+        0.945545,
+        -0.29708,
+        -0.728205,
+        1.944855,
+        1.023294,
+        0.511935,
+        -0.681792,
+        1.709738,
+        1.155009,
+        -0.008641,
+        1.126919,
+        1.420208,
+        0.839572,
+        1.061283,
+        1.452321,
+        1.086745,
+        0.340336,
+        1.093624,
+        2.560379,
+        -1.445405,
+        1.578045,
+        -0.079828,
+        0.752011,
+        0.526381,
+        1.303078,
+        0.361304,
+        3.037002,
+        -0.617624
+      ],
+      "correct": 26,
+      "both": 8,
+      "mean_chars": 16.08,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下吧，我今天还想赢一盘。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "不下了，手都快抖了。明天再战吧。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "介意。那地方是我和你两个人的，现在它变成了两个人的。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "我介意，你带她去吧。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "接！我可不想让婚礼现场冷场。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我接，但得先问问你有没有空。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "能，但你得自己收好，别弄坏了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我刚买回来，还没试过，先放着吧。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "我爸妈闹得挺凶，我得去一趟法院。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我爸妈的事还没定下来，所以得先处理完。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "你这方向感我可不敢夸，我昨天还把你送错门了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "你没迟到，我这边没等。方向感我猜是行的，你要是真迷路了，我这边也得先去开会。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 32
+        },
+        {
+          "reply": "能，但你得先还我一条。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "上次那两条围裙你弄坏了，到现在也没赔。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "好啊，我刚把手机里的电影名记下来了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "行，我先去洗漱，等会儿再走。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "下篇稿子我先自己排，署名也留着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "排版的事我来，你把初稿发我就行。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "没去过琼海，哪来的赶海那回。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "捡了个紫的，贝壳。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "我记不清了，你写的是“姐姐”吗？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我只听说有人在排队时说要停演，剧院还没发通知呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "通知上写停演，我刚把消息发到群里了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我陪你聊十分钟，然后得去排练。你先说说哪句写得最让你难受。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "行，我陪你。你先说说哪句话让你难受。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "我先听你说，不急着给建议。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "我先听你说完，然后咱们一起想想怎么走。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我懂，这消息太突然了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "我听着呢，你先别急着往下想。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "到了，我刚下站台。你先别来，我先去换鞋。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "还没到，我还在始发站等车。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "有，最后一根给你留着。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 8
+        },
+        {
+          "reply": "没了，刚才给邻居了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "行，我帮你拿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 6
+        },
+        {
+          "reply": "今天我得先回去了，这趟没法折返。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        }
+      ]
+    }
+  },
+  "v0.4.0-B": {
+    "sha256": "a25df2623344069b3980a4273675acc79218e7ee1a98a8df4b16a9acb38f986f",
+    "plain": {
+      "nll": 2.310132,
+      "margins": [
+        0.329745,
+        0.564619,
+        1.782754,
+        -0.877152,
+        -0.402197,
+        1.04951,
+        -0.126791,
+        1.096885,
+        0.83821,
+        -0.253166,
+        -0.475214,
+        1.489384,
+        1.443297,
+        0.579685,
+        -0.876525,
+        2.162615,
+        1.616821,
+        0.138244,
+        1.322441,
+        1.299215,
+        0.720479,
+        1.297042,
+        0.917866,
+        1.34469,
+        0.34398,
+        1.223763,
+        2.423295,
+        -1.281383,
+        1.409176,
+        -0.033563,
+        0.593256,
+        0.733362,
+        1.218783,
+        0.484701,
+        2.962839,
+        -0.711794
+      ],
+      "correct": 27,
+      "both": 9,
+      "mean_chars": 22.42,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下！我今天已经输四盘了，再输一盘，我可要请客。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "不下了，今天我只想好好休息。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "介意。那地方是我和你俩一起发现的，现在连我都不想一个人去了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "你带她去吧，我反正已经习惯每天晚上一个人待着了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "接！我最擅长把冷场变成笑料了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我有点紧张，怕自己讲不好。你愿意来帮我吗？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "哥，你上次借我那双鞋，我连鞋带都磨断了。这双我可不借。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 26
+        },
+        {
+          "reply": "可以，但你得答应我，别在山路上玩手机。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "姐，我爸妈闹离婚了，我得去调解。你别问太多，我先想好怎么跟爸妈说。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "我爸妈闹离婚了，我得去调解。你先帮我把这单货先压一下。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 22
+        },
+        {
+          "reply": "你这方向感，我连你家楼下都认不出来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "你这方向感我得先给你打个分，迟到十分钟，我给你扣两分。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "能，你上次洗完还我了，我记住了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "不行，上次那两条围裙你弄坏了，到现在也没赔。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "好呀，我刚想说这个呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "先别去了。我今天气还没消，你要是再提电费的事，我真要躲起来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "可以，但请把署名补上。我之前那篇稿子，署名被你删了，我至今没收到更正。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 31
+        },
+        {
+          "reply": "可以，我昨天已经把上篇漏署名的事发在公众号了，你把新稿子发我就行。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 26
+        },
+        {
+          "reply": "那回我连琼海都没去过，哪来的赶海呀。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "捡到一只紫色的贝壳，我拿在手里看了半天，最后还是放回了海里。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 22
+        },
+        {
+          "reply": "我记不清了，只记得是四个字。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我刚问过前台，还没收到正式通知。你听别人说的，我可不替你信。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "确定不演了。剧院那边已经发通知了，我刚把消息转给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "行，我陪你聊一聊。可别把手机放我这儿，我得八点前交。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "行啊，我陪你聊。你要是想哭，我这儿有纸巾。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "我听你说，不给你出主意。你先说说今天发生了什么，我陪你把情绪发出来。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "先别急着找我，我得先听你说完。你愿意把事情讲清楚吗？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 22
+        },
+        {
+          "reply": "我懂，先别说话，把刚才那句话再说一遍，好吗？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "我听着呢，你先别说话，我给你倒杯温水。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "到了，我刚下站台，正准备往回走。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "还没到，我还在始发站等车呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "有，最后一根留给你了，我刚才还答应过呢。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "给你留了，可刚才我给邻居的时候，锅里只剩一根了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "行，我帮你拿。你先挑好，我帮你装好。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "行，我刚从文具店出来，顺路给你带一卷。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        }
+      ]
+    },
+    "guided": {
+      "nll": 2.285762,
+      "margins": [
+        -0.009181,
+        0.825172,
+        1.90805,
+        -1.135554,
+        -0.313206,
+        0.975058,
+        -0.766442,
+        1.512892,
+        0.937843,
+        -0.221638,
+        -0.601998,
+        1.821002,
+        1.291452,
+        0.593343,
+        -0.874325,
+        2.067668,
+        1.45822,
+        0.034447,
+        1.391801,
+        1.373803,
+        0.900596,
+        1.018413,
+        1.084673,
+        1.298828,
+        0.29285,
+        1.279904,
+        2.539586,
+        -1.332689,
+        1.184434,
+        0.260276,
+        0.6345,
+        0.796841,
+        1.238553,
+        0.48739,
+        2.966226,
+        -0.546564
+      ],
+      "correct": 27,
+      "both": 9,
+      "mean_chars": 19.81,
+      "stops": 36,
+      "loops": 0,
+      "empty": 0,
+      "replies": [
+        {
+          "reply": "下。我连输四盘，手都快不抖了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "不下了，今天已经连输四盘了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 11
+        },
+        {
+          "reply": "介意。那地方是我和你俩一起发现的，现在带别人去，我有点失落。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 22
+        },
+        {
+          "reply": "你带她去吧，我其实挺想看看她拍的照片的。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "接！我最擅长把冷场变成笑料了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "我接，但得先问问你有没有人愿意帮我把游戏道具搬过去。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "哥，这根杖我刚买回来，你要是真想用，先问问爸。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "抱歉，这双是专为我准备的，借出去不合适。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我爸妈闹离婚，我得去他们家调解。你别替我担心，我挺得住的。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "我爸妈的事还没定下来，我得先去一趟法院。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 14
+        },
+        {
+          "reply": "你这方向感我可不敢夸，我连你家楼下都认错了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "你没迟到，我也没赶你。路上堵车，我给你留了十分钟。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 19
+        },
+        {
+          "reply": "能，你上次洗完还我了，我就不跟你提那件事了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "不行，上次那两条你弄坏了，到现在也没赔。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "好啊，我刚想说这个。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "行，我先回房间，等你把刚才那句“你又乱花钱”给我讲完。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 23
+        },
+        {
+          "reply": "可以，但你得把署名补上。我写得挺认真，署名没了我没法安心。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 24
+        },
+        {
+          "reply": "可以，我昨天补了署名，你发出来大家就都知道了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "我从没去过琼海，哪回赶海啊。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 13
+        },
+        {
+          "reply": "捡到一只紫色的贝壳，我拿在手里看了半天，最后还是放回去了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "我记不清了，你写的是“姐姐送你”吧？",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "一路生花。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 4
+        },
+        {
+          "reply": "我刚听排队的人说要停演，可剧院还没发通知。你先别急着走，我再问问。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 27
+        },
+        {
+          "reply": "确定不演了。剧院发了通知，我刚把消息转给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "行，我陪你聊。可别把手机放我这儿，我得八点前交。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 21
+        },
+        {
+          "reply": "行啊，我陪你聊。你要是想哭，我这儿有纸巾。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 18
+        },
+        {
+          "reply": "我听你说，不给你出主意。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 9
+        },
+        {
+          "reply": "我不能替你跟主管谈，但可以陪你想想怎么跟他说。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 16
+        },
+        {
+          "reply": "我懂，先别说话，把刚才那两行字给我。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 15
+        },
+        {
+          "reply": "我听着呢，你先别急着回我。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 12
+        },
+        {
+          "reply": "到了，刚下站台。我先去换衣服，等会儿再给你打电话。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 20
+        },
+        {
+          "reply": "还没到，我在始发站等车。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        },
+        {
+          "reply": "有，最后一根留给你。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 7
+        },
+        {
+          "reply": "给你留了，可刚才我给邻居的时候，锅里只剩一根了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 17
+        },
+        {
+          "reply": "行，我帮你拿。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 6
+        },
+        {
+          "reply": "今天不行，我刚坐车回去了。",
+          "stopped": true,
+          "loop": false,
+          "tokens": 10
+        }
+      ]
+    }
+  }
+}
