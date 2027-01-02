@@ -13,6 +13,15 @@ def dump(p, x):
     p.write_bytes((json.dumps(x, ensure_ascii=False, indent=2) + "\n").encode())
 
 
+def require_bf16(path):
+    check_matrices(path)
+    with path.open("rb") as f:
+        header = json.loads(f.read(int.from_bytes(f.read(8), "little")))
+    header.pop("__metadata__", None)
+    if {t["dtype"] for t in header.values()} != {"BF16"}:
+        raise ValueError(f"Expected BF16 LoRA matrices for v0.4.0 at {path}")
+
+
 def selected(folder):
     info = load(folder / "train_summary.json")
     s = load(folder / "selection.json")
@@ -28,9 +37,12 @@ def selected(folder):
     best = min(losses, key=lambda k: (losses[k], k))
     if best != s["best"] or not all(0 < x < 100 for x in losses.values()):
         raise ValueError("Invalid selection")
+    run = folder
     folder = folder if best == 125 else folder / f"checkpoint-{best}"
     matrix = folder / "adapter_model.safetensors"
-    check_matrices(matrix)
+    require_bf16(matrix)
+    for step in losses:
+        require_bf16(run / f"checkpoint-{step}" / "adapter_model.safetensors")
     cfg = load(folder / "adapter_config.json")
     if (cfg["r"], cfg["lora_alpha"], cfg["lora_dropout"], cfg["modules_to_save"]) != (
         8,
@@ -45,6 +57,7 @@ def selected(folder):
         target_modules=sorted(cfg["target_modules"]),
     )
     stats = {k: info[k] for k in ["global_step", "epoch", "elapsed_sec", "vram_peak"]}
+    stats["matrix_dtype"] = "BF16"
     return matrix, cfg, dict(**stats, **s)
 
 
@@ -58,9 +71,9 @@ def main():
     )
     a = p.parse_args()
     report = {}
-    for arm in "AB":
-        tag = "v0.4.0-" + arm
-        matrix, cfg, stats = selected(a.runs / tag)
+    arms = {tag: selected(a.runs / tag) for tag in ("v0.4.0-A", "v0.4.0-B")}
+    for tag, (matrix, cfg, stats) in arms.items():
+        arm = tag[-1]
         report[tag] = stats
         dest = a.runs / "release" / f"adapter-{tag}.safetensors"
         dest.parent.mkdir(parents=True, exist_ok=True)

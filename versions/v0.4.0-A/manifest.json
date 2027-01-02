@@ -1,0 +1,25 @@
+{
+  "version": "v0.4.0-A",
+  "train": "ablation/train.jsonl",
+  "samples": 1000,
+  "recipe": {
+    "arm": "A",
+    "initial_adapter": null,
+    "epochs": [
+      1
+    ],
+    "interval": 15,
+    "lr": 0.0001,
+    "chosen_step": 90
+  },
+  "files": {
+    "ablation/train.jsonl": "990aba67c24549ae9f6d24b0926ff205da6f59b495165f7183d201ebdecc5794",
+    "ablation/index.jsonl": "74b1740f00915b3b6cedac93b38ec20d255d7b1dce298b7cbec39e7f920fa098",
+    "ablation/prompt.txt": "6ff445f454e2dc7e2101a8be536c10bf042c097769f4d889ce7f04ccab061ea6",
+    "ablation/validation.jsonl": "930ce9473f351ca4ed7390d4cea7bc9d662b3ef44feeb3f67368446e240681ff",
+    "ablation/test.txt": "d821dccaecb83ce9d0d5000350ea13363dd2de185d4225ff82706562296499d3",
+    "versions/v0.4.0-A/adapter_config.json": "106f685d659a6f02faed6bd8f06cd25c09c2d60d6ebdeacfe84f2880e2fe5679"
+  },
+  "adapter_sha256": "c292ae7b42de65179c4be1c1da9643fd479fbfbd3feab9979cba9688236eab5a",
+  "matrices": 504
+}

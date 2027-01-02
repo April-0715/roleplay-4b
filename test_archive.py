@@ -1,14 +1,15 @@
 import json
 import unittest
 from pathlib import Path
-from workflow import ROOT, check, load, commands
-from diagnose import probes
+
 from compare import prep
+from diagnose import probes
+from workflow import ROOT, check, commands, load
 
 
 class ArchiveTests(unittest.TestCase):
     def test_manifests(self):
-        for ver in ["v0.1.0", "v0.2.0", "v0.3.0"]:
+        for ver in ["v0.1.0", "v0.2.0", "v0.3.0", "v0.4.0-A", "v0.4.0-B"]:
             matrix = ROOT / "versions" / ver / "adapter_model.safetensors"
             manifest = check(ver, matrix if matrix.exists() else None)
             plan = list(commands(ver, Path("base"), Path("output")))
